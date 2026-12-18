@@ -29,8 +29,8 @@ x402 is an emerging open standard from the Coinbase ecosystem focused on safer, 
 
 ### Ecosystem
 - [Token Verdict by VerdictX](https://verdictx-console.vercel.app/api/token-verdict) - Token safety verdicts for AI agents (SOLID / SHAKY / BAGGED / RUG) on Base and Solana tokens. $0.02 USDC per call via x402, no API key.
-- [Read Lite](https://x402-web-reader.vercel.app/api/read-lite) - URL to clean Markdown extraction for agents. $0.001 USDC per call on Base via x402, no API key.
-- [CryptoIntel](https://crypto-intel-agent.vercel.app) - Crypto news, sentiment, memecoin radar, token prices, and liquidations for trading agents, pay-per-call in USDC on Base via x402 ($0.001-$0.025).
+- [Read Lite](https://x402-web-reader.vercel.app/api/read-lite) - URL to clean Markdown extraction for agents. $0.005 USDC per call on Base via x402, no API key.
+- [CryptoIntel](https://crypto-intel-agent.vercel.app) - Crypto news, sentiment, memecoin radar, token prices, and liquidations for trading agents, pay-per-call in USDC on Base via x402 ($0.002-$0.50).
 - [x402Scan](https://x402scan.com/) - Analytics and overview of the x402 ecosystem.
 - [AgentZone](https://agentzone.fun/) - Unified explorer for trustless AI agents, combining ERC-8004 identity, x402 payment history, reputation signals, and live service status across Base and Arbitrum.
 - [AgentStatus](https://github.com/EvanRMora/agentstatus) - Heartbeat and cron monitoring API for AI agents with x402 micropayments, MCP tools, and multi-channel alerts.
